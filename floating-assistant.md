@@ -87,4 +87,4 @@
 
 如果您對本隱私權政策有任何疑問，或需要行使您的資料權利，請透過以下方式與我們聯繫：
 
-*   **開發者信箱**：[請填寫您的聯絡 Email，例如：support@example.com]
+*   **開發者信箱**：[weijingwork261121@gmail.com](mailto:weijingwork261121@gmail.com)
